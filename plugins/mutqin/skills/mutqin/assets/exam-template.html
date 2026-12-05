@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mutqin — PMP Practice</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/700.css">
+<style>
+:root{
+  --charcoal:#272425; --gold:#CEA167; --gold-d:#B48850; --ivory:#F5EFE6; --gray:#6D6D77;
+  --line:#E4DACB; --card:#FFFDF9; --ok:#2F7D5B; --ok-bg:#E6F2EC; --bad:#B4483C; --bad-bg:#F8E7E4;
+  --warn:#C27C1A;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--ivory);color:var(--charcoal);
+  font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;font-size:16px;line-height:1.7}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:980px;margin:0 auto;padding:20px 16px 48px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;
+  background:var(--card);border:1px solid var(--line);padding:10px 16px;border-radius:14px;position:sticky;top:10px;z-index:5;
+  box-shadow:0 4px 14px rgba(39,36,37,.06)}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{height:70px;width:auto;display:block}
+.brand .sep{width:1px;height:34px;background:var(--line)}
+.brand small{font-size:13px;color:var(--gray);font-weight:700}
+.hright{display:flex;align-items:center;gap:12px}
+.lang{background:transparent;border:1.5px solid var(--gold);color:var(--gold-d);border-radius:20px;padding:5px 14px;font-weight:700;font-size:14px}
+.lang:hover{background:var(--gold);color:var(--charcoal)}
+.timer{font-variant-numeric:tabular-nums;direction:ltr;font-weight:700;font-size:22px;letter-spacing:.5px;color:var(--ivory);
+  background:var(--charcoal);padding:4px 14px;border-radius:10px;border:1px solid var(--charcoal);min-width:120px;text-align:center}
+.timer.warn{color:#F3C07A;border-color:var(--warn)}
+.timer.crit{color:#fff;background:var(--bad);border-color:var(--bad);animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.75}}
+.timer-label{font-size:11px;color:var(--gray);text-align:center;margin-top:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:18px}
+h1{font-size:26px;margin:0 0 6px} h2{font-size:20px;margin:0 0 12px}
+.muted{color:var(--gray)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:18px 0}
+.fact{background:var(--ivory);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.fact b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.fact span{font-size:13px;color:var(--gray)}
+ul.rules{margin:8px 0 0;padding-inline-start:20px} ul.rules li{margin:4px 0}
+.btn{border:0;border-radius:11px;padding:11px 20px;font-weight:700;transition:.15s}
+.btn-gold{background:var(--gold);color:var(--charcoal)} .btn-gold:hover{background:var(--gold-d)}
+.btn-dark{background:var(--charcoal);color:var(--ivory)} .btn-dark:hover{background:#3d393a}
+.btn-ghost{background:transparent;border:1px solid var(--line);color:var(--charcoal)} .btn-ghost:hover{border-color:var(--gold)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn-flag.on{background:#FBEFD9;border-color:var(--warn);color:#8a560c}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.qnum{font-weight:700}
+.progress{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin:12px 0 4px}
+.progress i{display:block;height:100%;background:var(--gold);transition:width .25s}
+.stem{font-size:17px;white-space:pre-line;margin:16px 0 8px}
+.hint{font-size:13px;color:var(--warn);font-weight:700;margin-bottom:6px}
+.opts{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1.5px solid var(--line);border-radius:12px;
+  padding:12px 14px;text-align:start;width:100%;color:var(--charcoal)}
+.opt:hover{border-color:var(--gold)}
+.opt .k{flex:0 0 30px;height:30px;border-radius:8px;display:grid;place-items:center;background:var(--ivory);
+  font-weight:700;border:1px solid var(--line);font-family:system-ui,Arial,sans-serif}
+.opt.sel{border-color:var(--charcoal);background:#FBF7F0}
+.opt.sel .k{background:var(--charcoal);color:var(--ivory);border-color:var(--charcoal)}
+.opt.correct{border-color:var(--ok);background:var(--ok-bg)} .opt.correct .k{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-bg)} .opt.wrong .k{background:var(--bad);color:#fff;border-color:var(--bad)}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:7px;margin-top:12px}
+.cell{height:38px;border-radius:9px;border:1px solid var(--line);background:#fff;font-weight:700;position:relative;
+  font-variant-numeric:tabular-nums;color:var(--charcoal)}
+.cell.ans{background:var(--charcoal);color:var(--ivory);border-color:var(--charcoal)}
+.cell.cur{outline:2.5px solid var(--gold);outline-offset:1px}
+.cell.flag::after{content:"";position:absolute;top:3px;inset-inline-end:3px;width:8px;height:8px;border-radius:50%;background:var(--warn)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--gray);margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:5px;vertical-align:-1px;border:1px solid var(--line)}
+.score{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.ring{--p:0;width:130px;height:130px;border-radius:50%;display:grid;place-items:center;
+  background:conic-gradient(var(--c,var(--gold)) calc(var(--p)*1%),var(--line) 0)}
+.ring>div{width:104px;height:104px;border-radius:50%;background:var(--card);display:grid;place-items:center;text-align:center}
+.ring b{font-size:28px;font-variant-numeric:tabular-nums;direction:ltr;display:block}
+.band{display:inline-block;padding:3px 12px;border-radius:20px;font-weight:700;font-size:14px}
+table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:start;vertical-align:middle}
+th{color:var(--gray);font-weight:700;font-size:13px}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{height:8px;background:var(--line);border-radius:6px;overflow:hidden;min-width:80px}
+.bar i{display:block;height:100%}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.tab{border:1px solid var(--line);background:#fff;border-radius:20px;padding:6px 14px;font-size:14px}
+.tab.on{background:var(--charcoal);color:var(--ivory);border-color:var(--charcoal)}
+.rv{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}
+.tag{display:inline-block;font-size:12px;padding:2px 10px;border-radius:12px;background:var(--ivory);border:1px solid var(--line);color:var(--gray)}
+.tag.ok{background:var(--ok-bg);color:var(--ok);border-color:#bfdccd} .tag.bad{background:var(--bad-bg);color:var(--bad);border-color:#ecc6c0}
+.tag.skip{background:#FBEFD9;color:#8a560c;border-color:#f0d6a6}
+.explain{background:var(--ivory);border-inline-start:4px solid var(--gold);border-radius:10px;padding:12px 14px;margin-top:12px}
+.explain p{margin:4px 0}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.modal-bg{position:fixed;inset:0;background:rgba(39,36,37,.55);display:none;place-items:center;z-index:20;padding:16px}
+.modal-bg.show{display:grid}
+.modal{background:var(--card);border-radius:16px;padding:22px;max-width:440px;width:100%;border:1px solid var(--line)}
+.modal .acts{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+footer{text-align:center;color:var(--gray);font-size:13px;margin-top:28px}
+.hidden{display:none!important}
+@media (max-width:600px){.timer{font-size:18px;min-width:96px}h1{font-size:22px}.card{padding:16px}.brand small,.brand .sep{display:none}.brand img{height:52px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><img id="logoHdr" src="__LOGO__" alt="Ettqan إتقان"><span class="sep"></span><small id="hdrTitle"></small></div>
+    <div class="hright">
+      <button class="lang" id="btnLang" title="Language / اللغة"></button>
+      <div id="timerBox" class="hidden"><div class="timer" id="timer">00:00:00</div><div class="timer-label" data-i="timeLeft"></div></div>
+    </div>
+  </header>
+
+  <section id="vStart" class="card">
+    <img id="logoStart" alt="Ettqan إتقان" style="height:130px;width:auto;display:block;margin:4px auto 18px">
+    <h1 id="sTitle"></h1>
+    <div class="muted" id="sSub"></div>
+    <div class="facts">
+      <div class="fact"><b id="fN"></b><span data-i="nQ"></span></div>
+      <div class="fact"><b id="fT"></b><span data-i="totalTime"></span></div>
+      <div class="fact"><b id="fP"></b><span data-i="perQ"></span></div>
+    </div>
+    <h2 data-i="before"></h2>
+    <ul class="rules" id="rules"></ul>
+    <div class="nav"><button class="btn btn-gold" id="btnStart" data-i="start"></button></div>
+  </section>
+
+  <section id="vExam" class="hidden">
+    <div class="card">
+      <div class="qhead">
+        <div class="qnum" id="qNum"></div>
+        <button class="btn btn-ghost btn-flag" id="btnFlag"></button>
+      </div>
+      <div class="progress"><i id="prog"></i></div>
+      <div class="muted" style="font-size:13px" id="qAnswered"></div>
+      <div class="stem" id="qStem"></div>
+      <div class="hint" id="qHint"></div>
+      <div class="opts" id="qOpts"></div>
+      <div class="nav">
+        <div style="display:flex;gap:10px">
+          <button class="btn btn-dark" id="btnPrev" data-i="prev"></button>
+          <button class="btn btn-dark" id="btnNext" data-i="next"></button>
+        </div>
+        <button class="btn btn-gold" id="btnSubmit" data-i="submit"></button>
+      </div>
+    </div>
+    <div class="card">
+      <h2 style="font-size:16px;margin:0" data-i="board"></h2>
+      <div class="grid" id="grid"></div>
+      <div class="legend">
+        <span><i style="background:var(--charcoal)"></i><span data-i="lgAns"></span></span>
+        <span><i style="background:#fff"></i><span data-i="lgUn"></span></span>
+        <span><i style="background:var(--warn);border-radius:50%"></i><span data-i="lgFlag"></span></span>
+        <span><i style="outline:2px solid var(--gold)"></i><span data-i="lgCur"></span></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="vResult" class="hidden">
+    <div class="card">
+      <div class="score">
+        <div class="ring" id="ring"><div><div><b id="rPct"></b><div class="muted" style="font-size:13px" data-i="score"></div></div></div></div>
+        <div style="flex:1;min-width:260px">
+          <h1 style="margin-bottom:8px" data-i="result"></h1>
+          <div id="rBand"></div>
+          <div class="facts" style="margin:14px 0 0">
+            <div class="fact"><b id="rC"></b><span data-i="nCorrect"></span></div>
+            <div class="fact"><b id="rW"></b><span data-i="nWrong"></span></div>
+            <div class="fact"><b id="rS"></b><span data-i="nSkip"></span></div>
+            <div class="fact"><b id="rTime" class="ltr"></b><span data-i="used"></span></div>
+          </div>
+        </div>
+      </div>
+      <p class="muted" style="font-size:13px;margin-top:14px" data-i="bandNote"></p>
+    </div>
+    <div class="card">
+      <h2 data-i="byTask"></h2>
+      <table><thead><tr><th data-i="task"></th><th data-i="correct"></th><th style="width:35%" data-i="pct"></th></tr></thead><tbody id="taskRows"></tbody></table>
+    </div>
+    <div class="card">
+      <div class="qhead"><h2 style="margin:0" data-i="review"></h2>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn btn-gold" id="btnRetry" data-i="retry"></button>
+          <button class="btn btn-ghost" id="btnRestart" data-i="restart"></button>
+        </div>
+      </div>
+      <div class="tabs" style="margin-top:14px" id="tabs"></div>
+      <div id="review"></div>
+    </div>
+  </section>
+
+  <footer><span data-i="foot1"></span></footer>
+</div>
+
+<div class="modal-bg" id="modal"><div class="modal">
+  <h2 id="mTitle"></h2><div id="mBody" class="muted"></div>
+  <div class="acts" id="mActs"></div>
+</div></div>
+
+<!-- EXAM DATA: replaced by scripts/build_exam.py -->
+<script type="application/json" id="exam-data">__EXAM_JSON__</script>
+
+<script>
+(function(){
+  const DATA = JSON.parse(document.getElementById('exam-data').textContent);
+  document.getElementById('logoStart').src = document.getElementById('logoHdr').src;
+  const SPQ = Number(DATA.secondsPerQuestion) || 90;
+  const T = {
+    en:{brand:'Ettqan',sub:'Mutqin · PMP Practice',domain:d=>`${d} domain`,timeLeft:'Exam time remaining',nQ:'Questions',totalTime:'Total exam time',perQ:'Per question (average)',
+      before:'Before you start',rules:['The timer counts down the total exam time, not a time per question. You can move freely between questions.',
+        'Use “Mark for review” on any question you want to come back to.','When time runs out the exam is submitted automatically; unanswered questions count as wrong.',
+        'Answers and explanations appear only after you submit.','You can switch between English and Arabic at any time with the language button.'],
+      start:'Start exam',qnum:(i,n)=>`Question ${i} of ${n}`,answered:(a,n)=>`Answered ${a} of ${n}`,flag:'⚑ Mark for review',prev:'Previous',next:'Next',submit:'Finish & submit',
+      choose:n=>`Choose ${n===2?'two':n}`,board:'Question board',lgAns:'Answered',lgUn:'Unanswered',lgFlag:'Marked for review',lgCur:'Current question',
+      subTitle:'Submit the exam?',remain:'Time remaining',unans:n=>`You have <b>${n}</b> unanswered question${n>1?'s':''}.`,flagged:n=>`You have <b>${n}</b> question${n>1?'s':''} marked for review.`,
+      allDone:'You have answered all questions.',doSubmit:'Submit',back:'Back to questions',
+      score:'Score',result:'Exam result',nCorrect:'Correct',nWrong:'Wrong',nSkip:'Unanswered',used:'Time used',
+      bands:['Excellent','Good','Needs review'],auto:'Submitted automatically when time ran out',
+      bandNote:'Readiness levels are Ettqan’s guidance: 80% and above excellent · 70–79% good · below 70% needs review. They are not the official passing score.',
+      byTask:'Performance by task',task:'Task',correct:'Correct',pct:'Percentage',of:'of',review:'Answer review',retry:'Retry wrong answers only',restart:'Restart full exam',
+      tabAll:'All',tabWrong:'Wrong & unanswered',tabFlag:'Marked for review',q:'Question',tOk:'Correct',tBad:'Wrong',tSkip:'Unanswered',tFlag:'⚑ Marked',
+      ans:'Correct answer',yours:'Your answer',expl:'Explanation',trap:'The trap',none:'No questions in this view.',
+      foot1:'Mutqin by Ettqan · Developing organizations by empowering people',
+      min:m=>`${m} min`,minsec:(m,s)=>`${m} min ${s} s`,lang:'عربي'},
+    ar:{brand:'إتقان',sub:'مُتقِن · اختبار PMP التدريبي',domain:d=>`مجال ${d}`,timeLeft:'الوقت المتبقي للاختبار',nQ:'عدد الأسئلة',totalTime:'الوقت الكلي للاختبار',perQ:'لكل سؤال في المتوسط',
+      before:'قبل أن تبدأ',rules:['المؤقت يحسب الوقت الكلي للاختبار، وليس وقتاً لكل سؤال. تستطيع التنقل بين الأسئلة بحرية.',
+        'استخدم علامة «للمراجعة» لأي سؤال تريد العودة إليه.','عند انتهاء الوقت يُسلَّم الاختبار تلقائياً، والسؤال غير المجاب يُحسب خطأً.',
+        'الإجابات والشروح تظهر بعد التسليم فقط.','تستطيع التبديل بين العربية والإنجليزية في أي وقت من زر اللغة.'],
+      start:'ابدأ الاختبار',qnum:(i,n)=>`سؤال ${i} من ${n}`,answered:(a,n)=>`أجبت عن ${a} من ${n}`,flag:'⚑ للمراجعة',prev:'السابق',next:'التالي',submit:'إنهاء وتسليم',
+      choose:n=>n===2?'اختر إجابتين':`اختر ${n} إجابات`,board:'لوحة الأسئلة',lgAns:'مُجاب',lgUn:'غير مُجاب',lgFlag:'للمراجعة',lgCur:'السؤال الحالي',
+      subTitle:'تسليم الاختبار؟',remain:'الوقت المتبقي',unans:n=>`لديك <b>${n}</b> سؤال بدون إجابة.`,flagged:n=>`لديك <b>${n}</b> سؤال عليه علامة «للمراجعة».`,
+      allDone:'أجبت عن جميع الأسئلة.',doSubmit:'تسليم',back:'العودة للأسئلة',
+      score:'النتيجة',result:'نتيجة الاختبار',nCorrect:'إجابات صحيحة',nWrong:'إجابات خاطئة',nSkip:'بدون إجابة',used:'الوقت المستغرق',
+      bands:['ممتاز','جيد','يحتاج مراجعة'],auto:'سُلِّم تلقائياً عند انتهاء الوقت',
+      bandNote:'مستويات الجاهزية تقديرية حسب معايير إتقان: 80% فأكثر ممتاز · من 70% إلى 79% جيد · أقل من 70% يحتاج مراجعة. وهي ليست درجة النجاح الرسمية في الاختبار.',
+      byTask:'الأداء حسب المهمة',task:'المهمة',correct:'الصحيح',pct:'النسبة',of:'من',review:'مراجعة الإجابات',retry:'أعِد الأسئلة الخاطئة فقط',restart:'أعِد الاختبار كاملاً',
+      tabAll:'الكل',tabWrong:'الخاطئة وغير المجابة',tabFlag:'المعلَّمة للمراجعة',q:'سؤال',tOk:'صحيح',tBad:'خطأ',tSkip:'بدون إجابة',tFlag:'⚑ للمراجعة',
+      ans:'الإجابة الصحيحة',yours:'إجابتك',expl:'الشرح',trap:'الفخ المقصود',none:'لا توجد أسئلة في هذا التصنيف.',
+      foot1:'مُتقِن من إتقان · نطوّر الكيان بتمكين الإنسان',
+      min:m=>`${m} دقيقة`,minsec:(m,s)=>`${m} د ${s} ث`,lang:'English'}
+  };
+  let lang = (DATA.defaultLang === 'ar') ? 'ar' : 'en';
+  const L = () => T[lang];
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const pickLang = v => (v && typeof v === 'object') ? (v[lang] || v.en || v.ar || '') : (v || '');
+  const qv = q => q[lang] || q.en || q.ar;               // language block of a question
+  let Q = [], ans = [], flag = [], cur = 0, total = 0, left = 0, tick = null, startedAt = 0, usedSec = 0, filter = 'all', view = 'vStart', autoSub = false;
+
+  const fmt = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s/3600), m = Math.floor(s%3600/60), x = s%60;
+    return [h,m,x].map(v => String(v).padStart(2,'0')).join(':'); };
+  const fmtShort = s => { const m = Math.floor(s/60), x = s%60; return x ? L().minsec(m,x) : L().min(m); };
+  const need = q => q.answer.length;
+  const show = v => { view = v; ['vStart','vExam','vResult'].forEach(x => $(x).classList.toggle('hidden', x !== v)); };
+  const isRight = i => [...ans[i]].sort().join() === [...Q[i].answer].sort().join();
+
+  function applyLang(){
+    document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.title = lang === 'ar' ? 'مُتقِن — اختبار PMP التدريبي' : 'Mutqin — PMP Practice';
+    document.querySelectorAll('[data-i]').forEach(el => { const v = L()[el.dataset.i]; if (typeof v === 'string') el.textContent = v; });
+    $('btnLang').textContent = L().lang;
+    $('hdrTitle').textContent = DATA.domain ? L().domain(pickLang(DATA.domain)) : L().sub;
+    $('sTitle').textContent = pickLang(DATA.title) || L().sub;
+    $('sSub').textContent = pickLang(DATA.subtitle);
+    $('rules').innerHTML = L().rules.map(r => `<li>${esc(r)}</li>`).join('');
+    $('fN').textContent = Q.length; $('fT').textContent = fmtShort(total);
+    $('fP').textContent = SPQ % 60 ? (lang==='ar' ? `${Math.floor(SPQ/60)}:${String(SPQ%60).padStart(2,'0')} د` : `${Math.floor(SPQ/60)}:${String(SPQ%60).padStart(2,'0')} min`) : L().min(SPQ/60);
+    if (view === 'vExam') render();
+    if (view === 'vResult') paintResult();
+  }
+
+  function setup(list){
+    Q = list; ans = Q.map(() => []); flag = Q.map(() => false); cur = 0; autoSub = false;
+    total = Q.length * SPQ; left = total;
+    $('timer').textContent = fmt(left); $('timerBox').classList.add('hidden');
+    show('vStart'); applyLang(); window.scrollTo(0,0);
+  }
+
+  function start(){
+    show('vExam'); $('timerBox').classList.remove('hidden');
+    startedAt = Date.now(); const endAt = startedAt + total*1000;
+    clearInterval(tick);
+    tick = setInterval(() => { left = (endAt - Date.now())/1000; paintTimer(); if (left <= 0){ clearInterval(tick); finish(true); } }, 250);
+    paintTimer(); render(); window.scrollTo(0,0);
+  }
+
+  function paintTimer(){
+    const t = $('timer'); t.textContent = fmt(left);
+    t.classList.toggle('crit', left <= 60);
+    t.classList.toggle('warn', left > 60 && left <= Math.max(300, total*0.1));
+  }
+
+  function render(){
+    const q = Q[cur], v = qv(q), n = need(q);
+    $('qNum').textContent = L().qnum(cur+1, Q.length);
+    $('prog').style.width = ((cur+1)/Q.length*100) + '%';
+    $('qAnswered').textContent = L().answered(ans.filter(a => a.length).length, Q.length);
+    $('qStem').textContent = v.stem;
+    $('qHint').textContent = n > 1 ? L().choose(n) : '';
+    $('qOpts').innerHTML = Object.keys(q.en ? q.en.options : v.options).map(k =>
+      `<button class="opt ${ans[cur].includes(k)?'sel':''}" data-k="${k}"><span class="k">${k}</span><span>${esc(v.options[k])}</span></button>`).join('');
+    $('qOpts').querySelectorAll('.opt').forEach(b => b.onclick = () => pick(b.dataset.k));
+    $('btnFlag').textContent = L().flag; $('btnFlag').classList.toggle('on', flag[cur]);
+    $('btnPrev').disabled = cur === 0; $('btnNext').disabled = cur === Q.length - 1;
+    $('grid').innerHTML = Q.map((_,i) =>
+      `<button class="cell ${ans[i].length?'ans':''} ${flag[i]?'flag':''} ${i===cur?'cur':''}" data-n="${i}">${i+1}</button>`).join('');
+    $('grid').querySelectorAll('.cell').forEach(c => c.onclick = () => { cur = +c.dataset.n; render(); window.scrollTo({top:0,behavior:'smooth'}); });
+  }
+
+  function pick(k){
+    const n = need(Q[cur]), a = ans[cur];
+    if (n === 1) ans[cur] = [k];
+    else if (a.includes(k)) ans[cur] = a.filter(x => x !== k);
+    else if (a.length < n) ans[cur] = [...a, k];
+    else ans[cur] = [...a.slice(1), k];
+    render();
+  }
+
+  function modal(title, body, actions){
+    $('mTitle').textContent = title; $('mBody').innerHTML = body; $('mActs').innerHTML = '';
+    actions.forEach(([label, cls, fn]) => { const b = document.createElement('button'); b.className = 'btn ' + cls; b.textContent = label;
+      b.onclick = () => { $('modal').classList.remove('show'); fn && fn(); }; $('mActs').appendChild(b); });
+    $('modal').classList.add('show');
+  }
+
+  function askSubmit(){
+    const un = ans.filter(a => !a.length).length, fl = flag.filter(Boolean).length;
+    let body = `<p>${L().remain}: <b class="ltr">${fmt(left)}</b></p>`;
+    if (un) body += `<p>${L().unans(un)}</p>`;
+    if (fl) body += `<p>${L().flagged(fl)}</p>`;
+    if (!un && !fl) body += `<p>${L().allDone}</p>`;
+    modal(L().subTitle, body, [[L().doSubmit,'btn-gold',() => finish(false)],[L().back,'btn-ghost',null]]);
+  }
+
+  function finish(auto){
+    clearInterval(tick); autoSub = auto;
+    usedSec = Math.min(total, Math.round((Date.now() - startedAt)/1000));
+    $('timerBox').classList.add('hidden');
+    filter = 'all'; show('vResult'); paintResult(); window.scrollTo(0,0);
+  }
+
+  function paintResult(){
+    const c = Q.filter((_,i) => isRight(i)).length, s = ans.filter(a => !a.length).length, w = Q.length - c - s;
+    const pct = Math.round(c/Q.length*100);
+    const col = pct >= 80 ? 'var(--ok)' : pct >= 70 ? 'var(--gold)' : 'var(--bad)';
+    $('rPct').textContent = pct + '%';
+    $('ring').style.setProperty('--p', pct); $('ring').style.setProperty('--c', col);
+    const b = pct >= 80 ? 0 : pct >= 70 ? 1 : 2;
+    $('rBand').innerHTML = `<span class="band" style="background:${['var(--ok-bg)','#FBEFD9','var(--bad-bg)'][b]};color:${col}">${L().bands[b]}</span>`
+      + (autoSub ? ` <span class="tag skip">${L().auto}</span>` : '');
+    $('rC').textContent = c; $('rW').textContent = w; $('rS').textContent = s; $('rTime').textContent = fmt(usedSec);
+    const by = {};
+    Q.forEach((q,i) => { const key = (q.task && (q.task.en || q.task)) || '—';
+      (by[key] = by[key] || {label:pickLang(q.task) || key, n:0, c:0}).n++; if (isRight(i)) by[key].c++; });
+    $('taskRows').innerHTML = Object.entries(by).sort((a,b) => a[0].localeCompare(b[0],'en',{numeric:true})).map(([,v]) => {
+      const p = Math.round(v.c/v.n*100), cl = p>=80?'var(--ok)':p>=70?'var(--gold)':'var(--bad)';
+      return `<tr><td>${esc(v.label)}</td><td class="num">${v.c} ${L().of} ${v.n}</td>
+        <td><div style="display:flex;align-items:center;gap:8px"><div class="bar" style="flex:1"><i style="width:${p}%;background:${cl}"></i></div><span class="num ltr" style="min-width:40px">${p}%</span></div></td></tr>`;
+    }).join('');
+    $('btnRetry').disabled = (w + s) === 0;
+    paintReview();
+  }
+
+  function paintReview(){
+    const wrongN = Q.filter((_,i) => !isRight(i)).length;
+    const tabs = [['all',`${L().tabAll} (${Q.length})`],['wrong',`${L().tabWrong} (${wrongN})`],['flag',`${L().tabFlag} (${flag.filter(Boolean).length})`]];
+    $('tabs').innerHTML = tabs.map(([k,l]) => `<button class="tab ${filter===k?'on':''}" data-f="${k}">${l}</button>`).join('');
+    $('tabs').querySelectorAll('.tab').forEach(b => b.onclick = () => { filter = b.dataset.f; paintReview(); });
+    const idx = Q.map((_,i) => i).filter(i => filter==='all' || (filter==='wrong' && !isRight(i)) || (filter==='flag' && flag[i]));
+    $('review').innerHTML = idx.length ? idx.map(i => {
+      const q = Q[i], v = qv(q), ok = isRight(i), sk = !ans[i].length;
+      const opts = Object.keys(v.options).map(k => {
+        const corr = q.answer.includes(k), mine = ans[i].includes(k);
+        return `<div class="opt ${corr?'correct':(mine?'wrong':'')}" style="cursor:default"><span class="k">${k}</span><span>${esc(v.options[k])}</span></div>`; }).join('');
+      return `<div class="rv">
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+          <b>${L().q} ${i+1}</b>
+          <span class="tag ${sk?'skip':ok?'ok':'bad'}">${sk?L().tSkip:ok?L().tOk:L().tBad}</span>
+          ${flag[i]?`<span class="tag skip">${L().tFlag}</span>`:''}
+          <span class="tag">${esc(pickLang(q.task))}</span>
+        </div>
+        <div class="stem">${esc(v.stem)}</div>
+        <div class="opts">${opts}</div>
+        <div class="explain">
+          <p><b>${L().ans}:</b> <span class="ltr">${q.answer.join(', ')}</span>${sk?'':` · <b>${L().yours}:</b> <span class="ltr">${ans[i].join(', ')}</span>`}</p>
+          ${v.explanation?`<p><b>${L().expl}:</b> ${esc(v.explanation)}</p>`:''}
+          ${v.trap?`<p><b>${L().trap}:</b> ${esc(v.trap)}</p>`:''}
+        </div></div>`; }).join('')
+      : `<p class="muted" style="margin-top:14px">${L().none}</p>`;
+  }
+
+  $('btnLang').onclick = () => { lang = lang === 'en' ? 'ar' : 'en'; applyLang(); };
+  $('btnStart').onclick = start;
+  const toTop = () => window.scrollTo({top:0,behavior:'smooth'});
+  $('btnPrev').onclick = () => { if (cur > 0){ cur--; render(); toTop(); } };
+  $('btnNext').onclick = () => { if (cur < Q.length-1){ cur++; render(); toTop(); } };
+  $('btnFlag').onclick = () => { flag[cur] = !flag[cur]; render(); };
+  $('btnSubmit').onclick = askSubmit;
+  $('btnRestart').onclick = () => setup(DATA.questions.slice());
+  $('btnRetry').onclick = () => { const w = Q.filter((_,i) => !isRight(i)); if (w.length) setup(w); };
+  document.addEventListener('keydown', e => {
+    if (view !== 'vExam' || $('modal').classList.contains('show')) return;
+    const fwd = lang === 'ar' ? 'ArrowLeft' : 'ArrowRight', bwd = lang === 'ar' ? 'ArrowRight' : 'ArrowLeft';
+    if (e.key === fwd) $('btnNext').click();
+    if (e.key === bwd) $('btnPrev').click();
+    const k = e.key.toUpperCase(); if (Q[cur] && qv(Q[cur]).options[k] !== undefined) pick(k);
+  });
+
+  setup(DATA.questions.slice());
+})();
+</script>
+</body>
+</html>

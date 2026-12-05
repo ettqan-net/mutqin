@@ -1,0 +1,320 @@
+{
+ "title": {
+  "en": "Pilot Exam — People Domain",
+  "ar": "اختبار تجريبي — مجال People"
+ },
+ "subtitle": {
+  "en": "10 practice questions by Ettqan, aligned with ECO 2026",
+  "ar": "10 أسئلة تدريبية من إعداد إتقان وفق ECO 2026"
+ },
+ "domain": {
+  "en": "People",
+  "ar": "People"
+ },
+ "secondsPerQuestion": 90,
+ "defaultLang": "en",
+ "questions": [
+  {
+   "id": "ETQ-P-01",
+   "task": {
+    "en": "T1 – Develop a common vision",
+    "ar": "T1 – تطوير رؤية مشتركة"
+   },
+   "answer": "B",
+   "en": {
+    "stem": "A municipality is running a project to digitize building-permit applications. During the first sprint review, the design lead and the operations director describe project success differently: the design lead focuses on a modern user interface, while the operations director expects a measurable reduction in processing time. The team is unsure which direction to prioritize.\n\nWhat should the project manager do?",
+    "options": {
+     "A": "Ask the sponsor to decide which success measure the team should prioritize.",
+     "B": "Facilitate a session with both leaders to revisit the business case and agree on shared success criteria.",
+     "C": "Instruct the team to deliver both expectations in parallel to avoid conflict.",
+     "D": "Record the difference in expectations in the risk register and continue with the current backlog."
+    },
+    "explanation": "The decision point is a missing shared vision. Going back to the business case and agreeing on success criteria together builds that vision. A escalates something the PM should facilitate first. C splits the team's effort without settling the priority. D records the problem but does not resolve it.",
+    "trap": "Escalating or recording instead of facilitating"
+   },
+   "ar": {
+    "stem": "تنفّذ إحدى البلديات مشروعاً لرقمنة طلبات رخص البناء. في مراجعة السبرنت الأولى (Sprint Review)، وصف قائد التصميم ومدير العمليات نجاح المشروع بطريقتين مختلفتين: يركّز قائد التصميم على واجهة مستخدم عصرية، بينما يتوقع مدير العمليات انخفاضاً ملموساً في زمن معالجة الطلبات. والفريق غير متأكد أيّ الاتجاهين يعطيه الأولوية.\n\nماذا يجب على مدير المشروع أن يفعل؟",
+    "options": {
+     "A": "يطلب من الراعي أن يقرر أيّ مقياس للنجاح يعطيه الفريق الأولوية.",
+     "B": "ييسّر جلسة مع القائدين لمراجعة دراسة الجدوى (Business Case) والاتفاق على معايير نجاح مشتركة.",
+     "C": "يوجّه الفريق لتنفيذ التوقعين بالتوازي لتجنّب النزاع.",
+     "D": "يسجّل اختلاف التوقعات في سجل المخاطر ويستمر في العمل على قائمة المهام (Backlog) الحالية."
+    },
+    "explanation": "المطلوب رؤية مشتركة، والعودة إلى دراسة الجدوى (Business Case) والاتفاق على معايير النجاح هو ما يبنيها. A: تصعيد قبل أن يقوم مدير المشروع بدوره في التيسير. C: يشتّت جهد الفريق ولا يحسم الأولوية. D: يسجّل المشكلة ولا يحلها.",
+    "trap": "التصعيد أو التسجيل بدلاً من التيسير"
+   }
+  },
+  {
+   "id": "ETQ-P-02",
+   "task": {
+    "en": "T2 – Manage conflicts",
+    "ar": "T2 – إدارة النزاعات"
+   },
+   "answer": "D",
+   "en": {
+    "stem": "Midway through the construction of a residential tower, the site engineer and the MEP subcontractor's supervisor repeatedly argue in coordination meetings about the installation sequence of ductwork and ceiling works. The arguments are delaying decisions, and other attendees are disengaging.\n\nWhat should the project manager do first?",
+    "options": {
+     "A": "Escalate the matter to the subcontractor's management and request a replacement supervisor.",
+     "B": "Decide the installation sequence personally to stop the delays.",
+     "C": "Remove the topic from the coordination meeting agenda until the parties agree between themselves.",
+     "D": "Meet with both parties to understand their positions and the technical constraints behind them."
+    },
+    "explanation": "The word FIRST signals that the PM should understand the source of the conflict before acting, then move toward collaborative problem-solving. B is forcing, and it comes before any analysis. A escalates too early. C is withdrawal and leaves the conflict unresolved.",
+    "trap": "Forcing a decision under schedule pressure"
+   },
+   "ar": {
+    "stem": "في منتصف تنفيذ برج سكني، يتجادل مهندس الموقع ومشرف مقاول الأعمال الكهروميكانيكية (MEP) مراراً في اجتماعات التنسيق حول تسلسل تركيب مجاري الهواء وأعمال الأسقف. هذه الخلافات تؤخر القرارات، وبدأ بقية الحاضرين يفقدون اهتمامهم.\n\nما أول ما يجب على مدير المشروع فعله؟",
+    "options": {
+     "A": "يصعّد الأمر إلى إدارة المقاول ويطلب استبدال المشرف.",
+     "B": "يحدد تسلسل التركيب بنفسه لإيقاف التأخير.",
+     "C": "يحذف الموضوع من جدول أعمال اجتماع التنسيق حتى يتفق الطرفان فيما بينهما.",
+     "D": "يجتمع بالطرفين لفهم موقف كلٍّ منهما والقيود الفنية التي يستند إليها."
+    },
+    "explanation": "كلمة FIRST تعني أن نفهم مصدر النزاع أولاً ثم ننتقل إلى حل تعاوني. B: فرض للقرار قبل التحليل. A: تصعيد مبكر. C: انسحاب يترك النزاع قائماً.",
+    "trap": "فرض القرار تحت ضغط التأخير"
+   }
+  },
+  {
+   "id": "ETQ-P-03",
+   "task": {
+    "en": "T3 – Lead the project team",
+    "ar": "T3 – قيادة فريق المشروع"
+   },
+   "answer": "A",
+   "en": {
+    "stem": "A project manager at a humanitarian organization notices that a field officer, previously one of the most active team members, has missed two consecutive distribution reports and appears withdrawn during team calls. Other field officers have started covering the missing work.\n\nWhat should the project manager do?",
+    "options": {
+     "A": "Hold a private conversation with the field officer to understand what is affecting their work.",
+     "B": "Formally redistribute the field officer's responsibilities among the rest of the team.",
+     "C": "Notify the human resources department to start a performance improvement process.",
+     "D": "Raise the topic in the next team meeting so the team can agree on how to cover the gaps."
+    },
+    "explanation": "A servant leader deals with an individual's issue privately and tries to understand it before taking any action. B treats the symptom and adds load to the team. C is a formal escalation made before the cause is known. D discusses an individual's situation in front of the group.",
+    "trap": "Discussing an individual's issue in front of the team"
+   },
+   "ar": {
+    "stem": "يلاحظ مدير مشروع في منظمة إنسانية أن أحد الموظفين الميدانيين، وكان من أنشط أعضاء الفريق، لم يسلّم تقريرين متتاليين عن عمليات التوزيع، ويبدو منعزلاً في اجتماعات الفريق عن بُعد. وبدأ زملاؤه يغطّون العمل الناقص.\n\nماذا يجب على مدير المشروع أن يفعل؟",
+    "options": {
+     "A": "يعقد حديثاً خاصاً مع الموظف لفهم ما يؤثر على عمله.",
+     "B": "يعيد توزيع مسؤوليات الموظف رسمياً على بقية أعضاء الفريق.",
+     "C": "يبلغ إدارة الموارد البشرية لبدء خطة لتحسين الأداء.",
+     "D": "يطرح الموضوع في اجتماع الفريق القادم ليتفق الفريق على كيفية تغطية النقص."
+    },
+    "explanation": "القائد الخادم يعالج مشكلة الفرد في لقاء خاص، ويبدأ بالفهم قبل أي إجراء. B: علاج للعرَض ويزيد العبء على الفريق. C: تصعيد رسمي قبل معرفة السبب. D: يناقش وضع فرد أمام المجموعة.",
+    "trap": "مناقشة مشكلة فرد أمام الفريق"
+   }
+  },
+  {
+   "id": "ETQ-P-04",
+   "task": {
+    "en": "T4 – Engage stakeholders",
+    "ar": "T4 – إشراك أصحاب المصلحة"
+   },
+   "answer": "A",
+   "en": {
+    "stem": "A bank is implementing a new loan-origination system using an agile approach. In the fourth iteration, the team learns that the compliance department must approve every customer-facing screen, but compliance has not been involved in the project so far.\n\nWhat should the project manager do first?",
+    "options": {
+     "A": "Analyze the compliance department's interest and influence, then plan how to involve them in upcoming reviews.",
+     "B": "Ask the team to finish the remaining screens and then submit all of them to compliance at once.",
+     "C": "Inform the sponsor that the release date is at risk because of a late approval requirement.",
+     "D": "Request that the compliance department assign a representative to work full time with the team."
+    },
+    "explanation": "When a new stakeholder is discovered, the first step is to analyze their interest and influence and then plan their engagement. B postpones feedback and increases the risk of rework. C reports a problem instead of handling it. D jumps to a solution without analysis and may not be feasible.",
+    "trap": "Jumping to an engagement solution before analysis"
+   },
+   "ar": {
+    "stem": "يطبّق أحد البنوك نظاماً جديداً لإنشاء طلبات القروض باستخدام نهج أجايل. في التكرار (Iteration) الرابع، يكتشف الفريق أن إدارة الالتزام (Compliance) يجب أن توافق على كل شاشة يراها العميل، مع أن هذه الإدارة لم تُشرك في المشروع حتى الآن.\n\nما أول ما يجب على مدير المشروع فعله؟",
+    "options": {
+     "A": "يحلل اهتمام إدارة الالتزام ومدى تأثيرها، ثم يخطط لكيفية إشراكها في المراجعات القادمة.",
+     "B": "يطلب من الفريق إنهاء الشاشات المتبقية ثم تقديمها كلها لإدارة الالتزام دفعة واحدة.",
+     "C": "يبلغ الراعي بأن موعد الإصدار معرّض للخطر بسبب متطلب موافقة ظهر متأخراً.",
+     "D": "يطلب من إدارة الالتزام تعيين ممثل يعمل مع الفريق بدوام كامل."
+    },
+    "explanation": "عند اكتشاف صاحب مصلحة جديد نبدأ بتحليل اهتمامه وتأثيره ثم نخطط لإشراكه. B: يؤجل التغذية الراجعة ويرفع خطر إعادة العمل. C: ينقل المشكلة للراعي بدلاً من معالجتها. D: يقفز إلى حل قبل التحليل، وقد لا يكون ممكناً.",
+    "trap": "القفز إلى حل للإشراك قبل التحليل"
+   }
+  },
+  {
+   "id": "ETQ-P-05",
+   "task": {
+    "en": "T5 – Align stakeholder expectations",
+    "ar": "T5 – مواءمة توقعات أصحاب المصلحة"
+   },
+   "answer": "C",
+   "en": {
+    "stem": "A university is launching a new online learning platform. After the requirements workshops, both faculty representatives and the IT department signed off on the same requirements document. In follow-up conversations, however, each group describes the expected features differently.\n\nWhat should the project manager do?",
+    "options": {
+     "A": "Ask each group to submit its interpretation in writing and attach it to the requirements document.",
+     "B": "Proceed with development since both groups formally approved the document.",
+     "C": "Facilitate a joint session using prototypes to validate a common understanding of the requirements.",
+     "D": "Escalate the discrepancy to the project steering committee for a final decision."
+    },
+    "explanation": "A signature does not prove a shared understanding. A joint session around a prototype brings the two interpretations together. A keeps the two interpretations separate. B ignores a clear warning sign. D escalates something the PM can facilitate.",
+    "trap": "Treating formal sign-off as proof of agreement"
+   },
+   "ar": {
+    "stem": "تطلق إحدى الجامعات منصة جديدة للتعلم الإلكتروني. بعد ورش جمع المتطلبات، وقّع ممثلو أعضاء هيئة التدريس وإدارة تقنية المعلومات على وثيقة المتطلبات نفسها. لكن في المحادثات اللاحقة يصف كل طرف الخصائص المتوقعة بطريقة مختلفة.\n\nماذا يجب على مدير المشروع أن يفعل؟",
+    "options": {
+     "A": "يطلب من كل طرف تقديم تفسيره مكتوباً وإرفاقه بوثيقة المتطلبات.",
+     "B": "يستمر في التطوير لأن الطرفين وافقا رسمياً على الوثيقة.",
+     "C": "ييسّر جلسة مشتركة باستخدام نماذج أولية (Prototypes) للتحقق من وجود فهم مشترك للمتطلبات.",
+     "D": "يصعّد الاختلاف إلى اللجنة التوجيهية للمشروع لاتخاذ قرار نهائي."
+    },
+    "explanation": "التوقيع لا يثبت أن الفهم مشترك، والجلسة المشتركة حول نموذج أولي توحّد التفسيرين. A: يُبقي التفسيرين منفصلين. B: يتجاهل إشارة إنذار واضحة. D: تصعيد لأمر يستطيع مدير المشروع تيسيره.",
+    "trap": "اعتبار التوقيع الرسمي دليلاً على الاتفاق"
+   }
+  },
+  {
+   "id": "ETQ-P-06",
+   "task": {
+    "en": "T6 – Manage stakeholder expectations",
+    "ar": "T6 – إدارة توقعات أصحاب المصلحة"
+   },
+   "answer": "D",
+   "en": {
+    "stem": "Three months into a project to install an automated packaging line, the client's plant manager calls the project manager, frustrated that the line \"is not what was promised,\" although all completed deliverables have passed the agreed acceptance tests.\n\nWhat should the project manager do first?",
+    "options": {
+     "A": "Send the plant manager the signed acceptance test results to demonstrate compliance with the contract.",
+     "B": "Raise a change request to add the features the plant manager seems to be expecting.",
+     "C": "Ask the account manager to handle the relationship until the plant manager calms down.",
+     "D": "Listen to the plant manager's concerns to understand which expectations are not being met."
+    },
+    "explanation": "Before defending or changing anything, the PM needs to understand the expectation gap. A defends with evidence before listening. B proposes a change based on a guess. C hands off a relationship that belongs to the PM.",
+    "trap": "Defending with evidence before listening"
+   },
+   "ar": {
+    "stem": "بعد ثلاثة أشهر من بدء مشروع لتركيب خط تعبئة آلي، يتصل مدير مصنع العميل بمدير المشروع وهو منزعج لأن الخط «ليس ما وُعدنا به»، مع أن جميع المخرجات المنجزة اجتازت اختبارات القبول المتفق عليها.\n\nما أول ما يجب على مدير المشروع فعله؟",
+    "options": {
+     "A": "يرسل لمدير المصنع نتائج اختبارات القبول الموقّعة ليثبت الالتزام بالعقد.",
+     "B": "يرفع طلب تغيير لإضافة الخصائص التي يبدو أن مدير المصنع يتوقعها.",
+     "C": "يطلب من مدير الحساب التعامل مع العلاقة حتى يهدأ مدير المصنع.",
+     "D": "يستمع إلى مخاوف مدير المصنع ليفهم التوقعات التي لم تتحقق."
+    },
+    "explanation": "قبل الدفاع أو التغيير يجب أن نفهم الفجوة في التوقعات. A: دفاع بالأدلة قبل الاستماع. B: تغيير مبني على تخمين. C: يتخلى عن علاقة هي من مسؤولية مدير المشروع.",
+    "trap": "الدفاع بالأدلة قبل الاستماع"
+   }
+  },
+  {
+   "id": "ETQ-P-07",
+   "task": {
+    "en": "T7 – Help ensure knowledge transfer",
+    "ar": "T7 – المساعدة في ضمان نقل المعرفة"
+   },
+   "answer": "C",
+   "en": {
+    "stem": "A logistics company is rolling out a warehouse management system across five regional warehouses, each with its own implementation team. The project manager learns that the second warehouse team spent a week solving a barcode integration problem that the first team had already solved.\n\nWhat should the project manager do to prevent this from recurring?",
+    "options": {
+     "A": "Ask the first team to write a detailed manual covering every issue they encountered.",
+     "B": "Assign the first team's lead to perform the barcode integration at all remaining sites.",
+     "C": "Set up a shared knowledge repository and regular cross-team sessions to exchange issues and solutions.",
+     "D": "Report the duplicated effort to the PMO as a lesson learned at project closure."
+    },
+    "explanation": "The problem is that knowledge does not flow between teams while the work is running. A shared repository combined with regular sessions keeps it flowing. A captures knowledge once and does not keep it moving. B creates dependency on one person. D comes too late to help this project.",
+    "trap": "Capturing lessons learned only at closure"
+   },
+   "ar": {
+    "stem": "تنفّذ شركة لوجستية نظاماً لإدارة المستودعات في خمسة مستودعات إقليمية، ولكل مستودع فريق تنفيذ خاص به. يعلم مدير المشروع أن فريق المستودع الثاني قضى أسبوعاً في حل مشكلة ربط قارئات الباركود، وهي مشكلة سبق أن حلّها الفريق الأول.\n\nماذا يجب على مدير المشروع فعله لمنع تكرار ذلك؟",
+    "options": {
+     "A": "يطلب من الفريق الأول كتابة دليل مفصّل يغطي كل مشكلة واجهها.",
+     "B": "يكلّف قائد الفريق الأول بتنفيذ ربط الباركود في جميع المواقع المتبقية.",
+     "C": "ينشئ مستودع معرفة مشتركاً وجلسات دورية بين الفرق لتبادل المشكلات وحلولها.",
+     "D": "يرفع الجهد المكرر إلى مكتب إدارة المشاريع (PMO) كدرس مستفاد عند إغلاق المشروع."
+    },
+    "explanation": "المشكلة أن المعرفة لا تنتقل بين الفرق أثناء العمل، والمستودع المشترك مع الجلسات الدورية يضمن انتقالها. A: يوثّق المعرفة مرة واحدة ولا يضمن تداولها. B: يخلق اعتماداً على شخص واحد. D: متأخر جداً ولن يفيد هذا المشروع.",
+    "trap": "توثيق الدروس المستفادة عند الإغلاق فقط"
+   }
+  },
+  {
+   "id": "ETQ-P-08",
+   "task": {
+    "en": "T8 – Plan and manage communication",
+    "ar": "T8 – تخطيط الاتصالات وإدارتها"
+   },
+   "answer": "A",
+   "en": {
+    "stem": "A hospital is replacing its patient-record system. Night-shift nurses complain that they learn about planned system downtime only when the system becomes unavailable, while day-shift staff receive the notices in morning briefings.\n\nWhat should the project manager do?",
+    "options": {
+     "A": "Review and update the communications management plan to address the needs of night-shift staff.",
+     "B": "Ask the nursing supervisors to inform night-shift staff verbally about upcoming downtime.",
+     "C": "Schedule all future downtime windows during the day shift only.",
+     "D": "Log the issue in the issue log and monitor whether complaints continue."
+    },
+    "explanation": "One stakeholder group is consistently missed, so the gap is in the communications plan itself and has to be fixed there. B is an informal workaround that depends on individuals. C changes the operation to cover for a communication failure, and it is not practical. D monitors instead of fixing.",
+    "trap": "An informal workaround instead of fixing the plan"
+   },
+   "ar": {
+    "stem": "يستبدل أحد المستشفيات نظام السجلات الطبية للمرضى. تشتكي ممرضات المناوبة الليلية من أنهن لا يعلمن بفترات توقف النظام المخطط لها إلا عندما يتوقف فعلاً، بينما يتلقى موظفو المناوبة النهارية الإشعارات في الاجتماع الصباحي.\n\nماذا يجب على مدير المشروع أن يفعل؟",
+    "options": {
+     "A": "يراجع خطة إدارة الاتصالات ويحدّثها لتلبية احتياجات موظفي المناوبة الليلية.",
+     "B": "يطلب من مشرفات التمريض إبلاغ موظفي المناوبة الليلية شفهياً بفترات التوقف القادمة.",
+     "C": "يجدول جميع فترات التوقف المستقبلية خلال المناوبة النهارية فقط.",
+     "D": "يسجّل المشكلة في سجل القضايا (Issue Log) ويراقب ما إذا استمرت الشكاوى."
+    },
+    "explanation": "فئة من أصحاب المصلحة تُغفل باستمرار، فالخلل في خطة الاتصال نفسها ويجب إصلاحه هناك. B: حل غير رسمي يعتمد على الأفراد. C: يغيّر التشغيل لتغطية خلل في الاتصال، وهو غير عملي. D: مراقبة بدلاً من إصلاح.",
+    "trap": "حل غير رسمي بدلاً من إصلاح الخطة"
+   }
+  },
+  {
+   "id": "ETQ-P-09",
+   "task": {
+    "en": "T3 – Lead the project team",
+    "ar": "T3 – قيادة فريق المشروع"
+   },
+   "answer": "A, C",
+   "en": {
+    "stem": "A newly formed agile team of software developers and data analysts repeatedly fails to complete user stories that require both skill sets, because each group waits for the other to finish its part first.\n\nWhich two actions should the project manager take? (Choose two.)",
+    "options": {
+     "A": "Encourage pairing between developers and data analysts on shared stories.",
+     "B": "Split each story into separate development and analysis stories assigned to each group.",
+     "C": "Facilitate a retrospective for the team to identify ways to improve collaboration.",
+     "D": "Ask the functional managers to set individual targets for each specialist.",
+     "E": "Extend the iteration length to give each group more time."
+    },
+    "explanation": "Pairing builds a cross-functional team, and a retrospective lets the team improve how it works on its own. B splits stories by skill instead of by value, which strengthens the silos. D adds individual targets that work against teamwork. E adds time without fixing the cause.",
+    "trap": "Splitting stories by skill instead of by value"
+   },
+   "ar": {
+    "stem": "فريق أجايل حديث التكوين يضم مطوّري برمجيات ومحللي بيانات، ويفشل مراراً في إنجاز قصص المستخدم (User Stories) التي تحتاج المهارتين معاً، لأن كل مجموعة تنتظر الأخرى لتنهي جزءها أولاً.\n\nما الإجراءان اللذان يجب على مدير المشروع اتخاذهما؟ (اختر إجابتين)",
+    "options": {
+     "A": "يشجّع العمل الثنائي (Pairing) بين المطوّرين ومحللي البيانات على القصص المشتركة.",
+     "B": "يقسّم كل قصة إلى قصة تطوير وقصة تحليل منفصلتين ويسند كلاً منهما لمجموعتها.",
+     "C": "ييسّر اجتماعاً استعادياً (Retrospective) ليحدد الفريق طرقاً لتحسين التعاون.",
+     "D": "يطلب من المديرين الوظيفيين وضع أهداف فردية لكل متخصص.",
+     "E": "يطيل مدة التكرار ليمنح كل مجموعة وقتاً أكبر."
+    },
+    "explanation": "العمل الثنائي (pairing) يبني فريقاً متعدد المهارات، والاجتماع الاستعادي (retrospective) يتيح للفريق تحسين طريقة عمله بنفسه. B: تقسيم القصص حسب المهارة بدلاً من القيمة يعزز الانعزال بين المجموعتين. D: أهداف فردية تُضعف روح الفريق. E: يضيف وقتاً ولا يعالج السبب.",
+    "trap": "تقسيم القصص حسب المهارة بدلاً من القيمة"
+   }
+  },
+  {
+   "id": "ETQ-P-10",
+   "task": {
+    "en": "T5 – Align stakeholder expectations",
+    "ar": "T5 – مواءمة توقعات أصحاب المصلحة"
+   },
+   "answer": "D",
+   "en": {
+    "stem": "A new procurement procedure was designed by the head-office team and approved by the sponsor. During rollout, regional managers rejected the procedure, stating that they had never been consulted.\n\nWhat should the project manager have done to prevent this situation?",
+    "options": {
+     "A": "Obtained formal sign-off from the sponsor earlier in the project.",
+     "B": "Prepared a detailed training plan for the regional managers before rollout.",
+     "C": "Included the regional managers in the distribution list of the monthly status reports.",
+     "D": "Engaged the regional managers early to gather their input and expectations during design."
+    },
+    "explanation": "Involving affected stakeholders early during design reduces later resistance. A was already done and did not prevent the rejection. B teaches people the procedure but does not involve them in shaping it. C is one-way communication, not engagement.",
+    "trap": "Mistaking one-way communication for engagement"
+   },
+   "ar": {
+    "stem": "صمّم فريق المقر الرئيسي إجراءً جديداً للمشتريات ووافق عليه الراعي. وعند بدء التطبيق رفض المديرون الإقليميون الإجراء، وقالوا إنه لم تتم استشارتهم أبداً.\n\nماذا كان يجب على مدير المشروع فعله لمنع هذا الموقف؟",
+    "options": {
+     "A": "الحصول على موافقة رسمية من الراعي في وقت أبكر من المشروع.",
+     "B": "إعداد خطة تدريب مفصلة للمديرين الإقليميين قبل التطبيق.",
+     "C": "إضافة المديرين الإقليميين إلى قائمة توزيع تقارير الحالة الشهرية.",
+     "D": "إشراك المديرين الإقليميين مبكراً لجمع آرائهم وتوقعاتهم أثناء التصميم."
+    },
+    "explanation": "إشراك أصحاب المصلحة المتأثرين مبكراً أثناء التصميم يقلّل مقاومتهم لاحقاً. A: تم فعلاً ولم يمنع الرفض. B: يعلّمهم الإجراء لكنه لا يشركهم في صياغته. C: اتصال باتجاه واحد وليس إشراكاً.",
+    "trap": "الخلط بين الاتصال باتجاه واحد والإشراك"
+   }
+  }
+ ]
+}
