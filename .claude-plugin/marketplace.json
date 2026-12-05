@@ -1,0 +1,13 @@
+{
+  "name": "ettqan",
+  "description": "إضافات منظومة إتقان للاستشارات وإدارة المشاريع | Ettqan plugins",
+  "owner": { "name": "Ettqan إتقان", "email": "info@ettqan.com" },
+  "plugins": [
+    {
+      "name": "mutqin",
+      "source": "./plugins/mutqin",
+      "description": "مُتقِن: رفيقك لاختبار PMP وفق PMBOK 8 و ECO 2026 | Mutqin: your PMP study companion",
+      "version": "1.0.0"
+    }
+  ]
+}
