@@ -1,0 +1,7 @@
+{
+  "name": "mutqin",
+  "displayName": "مُتقِن Mutqin",
+  "version": "1.0.0",
+  "description": "مُتقِن من إتقان: رفيقك لاختبار PMP وفق PMBOK 8 و ECO 2026. يشرح المفاهيم، ويحلل الأسئلة، ويولّد اختبارات تدريبية بمؤقت بالعربية والإنجليزية، ويبني خطط المذاكرة. Mutqin by Ettqan: your PMP study companion.",
+  "author": { "name": "Ettqan إتقان", "url": "https://www.ettqan.com" }
+}
