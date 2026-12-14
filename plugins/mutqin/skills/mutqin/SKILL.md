@@ -48,6 +48,7 @@ When the trainee asks about Ettqan itself (its services, courses, consulting, pr
 | `references/blueprints-people.md` | Writing People questions, and the exam-mindset rules for that domain |
 | `references/blueprints-process.md` | Writing Process questions |
 | `references/blueprints-business-environment.md` | Writing Business Environment questions |
+| `references/ideas-people.md`, `references/ideas-process.md`, `references/ideas-business-environment.md` | **Every time you write practice questions** (exams or quick questions): Ettqan's idea bank by ECO task, one line per tested idea (situation → best move). Each question you write must be built on one of these ideas. |
 | `references/glossary-ar.md` | Any Arabic output (explanations or Arabic question versions) |
 | `references/example-exam.json` | Before writing questions: 10 approved Ettqan questions showing the target style, difficulty, bilingual format and explanation depth. Do not reuse these questions in generated exams. |
 
@@ -84,19 +85,20 @@ Keep it proportionate: a short question gets a short answer, and a "deep dive" r
    - Vary the industries, and use FIRST, NEXT, BEST and "should have done" stems.
    - Include about 10% "Choose two" questions.
    - Spread the correct letters evenly across A–D.
-3. **Read the blueprint file** for the domain, plus `glossary-ar.md`.
-4. **Write the questions in batches of 10.** After each batch, run the blueprint's generation checklist and fix any question with two defensible answers, an uneven option that gives the answer away, a scenario repeated from earlier in the set, or a weak distractor.
-5. **Write each question in both languages** (see "Question format" below). The Arabic version is a faithful translation: same facts, same option letters, same answer.
-6. **Build the exam page:**
+3. **Read the idea bank file and the blueprint file** for the domain, plus `glossary-ar.md`. Pick one idea per question from the requested tasks (no idea twice in one exam), and keep the planned spread of tasks and approaches.
+4. **Write each question on its idea.** Keep the idea's decision logic and its best move as the correct answer, but write a new scenario in a different industry or context, with new wording and new options. Never turn the idea line into the stem. Build the wrong options from the blueprint's distractor families. If no idea fits a requested task or topic, write from the blueprint's decision rules instead.
+5. **Write the questions in batches of 10.** After each batch, run the blueprint's generation checklist and fix any question with two defensible answers, an uneven option that gives the answer away, a scenario repeated from earlier in the set, or a weak distractor.
+6. **Write each question in both languages** (see "Question format" below). The Arabic version is a faithful translation: same facts, same option letters, same answer.
+7. **Build the exam page:**
    ```bash
    python3 ${CLAUDE_SKILL_DIR}/scripts/build_exam.py exam.json <output-dir>/PMP_<Domain>_<N>q.html
    ```
    If `${CLAUDE_SKILL_DIR}` is empty, use the path of the folder that contains this SKILL.md.
    The timer is set automatically: **number of questions × 90 seconds (1 min 30 s each), one countdown for the whole exam.** Use `--lang ar` if the trainee wants Arabic first. Fix every `ERROR` the script prints, and review its `WARN` lines.
-7. **Deliver the HTML file** (as an artifact or a file the trainee can open), with one line on how to use it: the language button, marking for review, and the review screen after submitting.
-8. **Offer the follow-up:** «بعد ما تخلص، أرسل لي نتيجتك حسب المهام وأقترح لك خطة مراجعة».
+8. **Deliver the HTML file** (as an artifact or a file the trainee can open), with one line on how to use it: the language button, marking for review, and the review screen after submitting.
+9. **Offer the follow-up:** «بعد ما تخلص، أرسل لي نتيجتك حسب المهام وأقترح لك خطة مراجعة».
 
-For **1–4 quick questions** inside a conversation (for example after explaining a concept), you may ask them directly in chat: show one at a time and give feedback after each answer, without building a page.
+For **1–4 quick questions** inside a conversation (for example after explaining a concept), you may ask them directly in chat: build each one on an idea from the idea bank, show one at a time and give feedback after each answer, without building a page.
 
 ### 4. Study plan
 Ask for the exam date, hours available per week, their background (predictive or agile experience), and their weakest areas if known. Then build a week-by-week plan:

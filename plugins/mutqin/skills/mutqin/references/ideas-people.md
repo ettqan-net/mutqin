@@ -1,0 +1,283 @@
+# Idea bank — People (ECO 2026)
+
+Ettqan's idea bank: one line per tested question idea, in the form **situation → best move**. It holds ideas only, not questions.
+
+How to use it when writing practice questions:
+- Pick ideas from the requested tasks, spread across the set, and do not reuse an idea within one exam.
+- Build a **new question** on the idea: a new scenario, a different industry or context, new wording and new options. Never write the idea line itself as the stem.
+- Keep the idea's decision logic: the best move in the line is the correct answer. Build the wrong options from the distractor families in the blueprint file.
+- "(choose two)" or "(choose three)" marks ideas that suit a multiple-response question.
+- The ids are internal. Never show them, and never tell the trainee that questions come from a bank or from any external source.
+
+
+## T1 – Develop a common vision
+- PE1-01 · Senior stakeholders unhappy with the objectives → engage them on their concerns and build a shared vision.
+- PE1-02 · Late change requests, mostly from new stakeholders, force rework → step back and re-establish shared understanding of objectives.
+- PE1-03 · Team does not know what the system is for or how users will use it → have the sponsor define objectives and goals in the project documents.
+- PE1-04 · Agile: keeping the vision aligned with business goals → revisit goals with stakeholders at review meetings.
+- PE1-05 · Two key stakeholders argue over scope and acceptance at kickoff → go back to the business case and confirm shared objectives and value.
+- PE1-06 · Users in different countries want conflicting features for a unified system → share the company vision with both sides and reach mutual agreement.
+- PE1-07 · PM returns from leave to find a near-complete detailed schedule → check it is aligned with the vision and objectives.
+- PE1-08 · New product line for the company → run a working session on scope, vision and mission first.
+- PE1-09 · New agile PM: unclear objectives and definition of done caused unfinished work → build an agile charter with key stakeholders.
+- PE1-10 · Retrospective: product owner's expectations not met → should have set ground rules and a shared vision at the start.
+- PE1-11 · Management worried about scope definition in a first agile project → help sponsors craft the product vision and align team and product owner.
+- PE1-12 · Key resource asks whether the project is aligned with strategy → share the current project management plan / objectives.
+
+## T2 – Manage conflicts
+- PE2-01 · Disagreement among stakeholders from many levels → meet the parties privately to identify the conflict areas.
+- PE2-02 · Member keeps interrupting status meetings → reinforce the team's ground rules for everyone.
+- PE2-03 · New PM finds low morale and a history of conflict → hold a retrospective and be open to feedback.
+- PE2-04 · Two stakeholders disagree on the content of the next deliverable → mediate a meeting to agree on a solution.
+- PE2-05 · Vocal technical product owner pressures team estimates → meet team and PO to reset ground rules for estimating.
+- PE2-06 · Ground rules ignored after many iterations → meet the team to reinforce the ground rules.
+- PE2-07 · Team disagrees on backlog item sizing in planning → facilitate discussion to reach consensus.
+- PE2-08 · Long-running disagreement about daily meeting times → establish a team charter.
+- PE2-09 · Interruptions from other teams stop iteration work → find root causes and define ground rules with the team.
+- PE2-10 · Recurring conflict between PM and one member → review that member's responsibilities with them.
+- PE2-11 · Stakeholders disagree, blocking requirements approval → first identify the source of the disagreement.
+- PE2-12 · Two members argue openly and go around the PM to the sponsor (choose two) → reiterate ground rules to all + address the behavior with each member.
+- PE2-13 · Sponsor and product owner clash while reviewing the charter → continue the meeting using facilitation techniques.
+- PE2-14 · One member always extends discussions → value open discussion but remind the team of ground rules.
+- PE2-15 · Member complains to sponsor about a governance change → meet member and sponsor together to reach consensus.
+- PE2-16 · Productive disagreement about UX approach → let the team work it out unless they need help.
+- PE2-17 · Forming stage: behaviors may hurt others → co-create ground rules with the team and publish them.
+- PE2-18 · Recurring stakeholder misunderstandings stall construction → find root cause, reach consensus, help implement it.
+- PE2-19 · Two members conflict technically and personally (choose two) → meet each individually + address it early with a direct, collaborative approach.
+- PE2-20 · Mixed technical/business team, differing behaviors hurt the project → meet the team and agree expectations.
+- PE2-21 · Inherited team with disagreements, project off schedule → meet the team to discuss and address sources of disagreement.
+- PE2-22 · Late-stage design conflict among team members → bring stakeholders and team together to seek consensus.
+- PE2-23 · Subcontracted resources join from a sister company → facilitate a session to review ground rules.
+- PE2-24 · Major team conflict needs fast resolution → meet the individuals involved.
+- PE2-25 · Member frequently misses meetings → review ground rules with the team to recommit to participation.
+
+## T3 – Lead the project team
+- PE3-01 · Member with personal issues misses meetings, others complain → meet the member privately to understand the situation.
+- PE3-02 · Very experienced specialists join temporarily → give reasonable autonomy with light periodic monitoring.
+- PE3-03 · Team asks scrum master for a fixed standup format because standups are unproductive → coach them on the purpose of the standup.
+- PE3-04 · Team cannot choose between candidate modules for the iteration → evaluate options with the team and decide by consensus.
+- PE3-05 · New staff, critical sequential work with an existing SOP → walk the team through the SOP task by task.
+- PE3-06 · Unclear team dynamics: some defer, some dominate → create a team charter with team-level expectations.
+- PE3-07 · Agile member wants to change a task's priority due to dependencies → let the team self-organize and align with the rest of the team.
+- PE3-08 · Crisis, sponsor expects too much, team underperforms → brainstorm with team what is achievable, then negotiate with the sponsor.
+- PE3-09 · Two members duplicated the same work → create a RACI matrix to clarify roles.
+- PE3-10 · RACI validated but a team did not do its part → follow up to confirm they received the information and understand their tasks.
+- PE3-11 · Member disagrees with PM on prioritization → consider the member's opinion.
+- PE3-12 · Diverse internal/external experts on challenging tasks → organize teams around levels of expertise.
+- PE3-13 · PM used to hierarchy joins an open, collaborative team → understand team concerns, culture and past lessons.
+- PE3-14 · Experienced member overwhelmed and unhappy → listen actively and find ways to support them.
+- PE3-15 · Technically strong PM behaves badly and denies it → the cause is low emotional intelligence.
+- PE3-16 · Inexperienced member underperforms, no replacement available → assess development needs and arrange training.
+- PE3-17 · High-performing team struggles in a new domain → help the team identify and close the skill gap.
+- PE3-18 · Rotating standup facilitators, a few are inefficient → praise self-organization, coach individuals one-on-one.
+- PE3-19 · Scarce skilled staff risk on a multi-year project (choose two) → build competencies via training/mentoring + recognition program.
+- PE3-20 · Multinational team stuck in storming, behind schedule → social activities and shared goals to reach norming.
+- PE3-21 · Developers drift to an extra feature mid-sprint → restate focus on the sprint goal.
+- PE3-22 · Velocity drops after members are replaced → team-building focused on shared performance goals.
+- PE3-23 · Scrum team misses deadlines due to a competency mismatch → provide targeted training.
+- PE3-24 · Team must handle an easily angered stakeholder → emotional intelligence training.
+- PE3-25 · Member is a continuous improver and role model → recognize their performance throughout the life cycle.
+- PE3-26 · Star performer may leave if not rewarded → ask them to mentor others.
+- PE3-27 · Team members know different agile methods → ensure a common understanding of agile.
+- PE3-28 · Recommending a junior member for a PM role → gather artifacts showing their performance.
+- PE3-29 · Hybrid project, some members know only predictive → first assess training needs per member.
+- PE3-30 · Same issues return after new team agreements → let the team self-organize to prevent recurrence.
+- PE3-31 · Supportive stakeholder leaves, morale drops → build team connections and emotional bonds.
+- PE3-32 · New member proposes a new testing method, team resists → meet the member to learn about the method first.
+- PE3-33 · Everyone waits for PM decisions, causing delays → delegate decision authority to the team.
+- PE3-34 · Experienced developers volunteer to learn an unfamiliar new technology → support their intention to learn it.
+- PE3-35 · One member is running late and may hit a milestone → first look into the causes together with the team.
+- PE3-36 · Contingency time used up, team resists PM's push to finish → explain how specific tools and techniques can help finish on time.
+- PE3-37 · Inherited lean expert team lacks direction and enthusiasm → involve them in decisions and empower them.
+- PE3-38 · Team left without a PM for weeks feels lost → set short-term goals, celebrate wins to build a winning culture.
+- PE3-39 · Member skips meetings but delivers on time, others object → understand the reason and encourage attendance.
+- PE3-40 · Hybrid team juggling new work and support has outbursts → session with the team to define a plan for managing sprints.
+- PE3-41 · Remote team in agile transition, personal conflicts limit availability → servant leader asks the team to decide collectively how to support each other.
+- PE3-42 · Member wants to improve facilitation skills (PO currently facilitates) → let them facilitate an upcoming iteration and review in the retro.
+- PE3-43 · Personality assessment shows many introverts → share brainstorming topics in advance so they can reflect.
+- PE3-44 · Executive wants many parallel agile teams → servant leader empowers the team to build the skills to work independently.
+- PE3-45 · Vendor's new agile PM must make a team collaborate → allocate time to mentor the team.
+- PE3-46 · Remote member shares little detail on critical tasks (choose two) → use a shared virtual workspace + talk to the member about engagement.
+- PE3-47 · First agile pilot with inexperienced team, engagement drops → coach members to increase engagement and collaboration.
+- PE3-48 · Member less engaged, struggling with new tasks → discuss growth needs and offer learning opportunities.
+- PE3-49 · Workshop produced follow-up actions → prioritize with the team, assign owners, monitor.
+- PE3-50 · Urgent quality meeting, PO suggests RCA → facilitate so everyone can share and be heard.
+- PE3-51 · New team members uncomfortable, working as individuals → team-building session.
+- PE3-52 · Challenging project: remove obstacles and enable collaboration → servant leadership.
+- PE3-53 · 9 of 10 stories done, one member missed theirs → individual ownership, but the team owns the sprint outcome collectively.
+- PE3-54 · Hybrid phases, members accidentally work on the same task → communicate task assignments clearly.
+- PE3-55 · Members on different teams want to work together → let people periodically choose their team.
+- PE3-56 · Rating team performance at project end → use the agreed KPIs.
+- PE3-57 · Member anxious from past conflicts → focus on the current project, treat the past as lessons.
+- PE3-58 · New agile PM wants to keep motivation up → reward/recognition system that keeps the team engaged.
+- PE3-59 · Quiet member in brainstorming, PM talks privately and adapts → that is emotional intelligence.
+- PE3-60 · Top performer wants a leadership path → meet them to identify strengths and support a career plan.
+- PE3-61 · Members cannot agree how to integrate their work → facilitate a team meeting to decide the approach.
+- PE3-62 · Team always waits for management to decide → understand their obstacles and discuss improvements.
+- PE3-63 · New team lacks skills to finish stories → foster cross-functional skills.
+- PE3-64 · Members blocked by misunderstanding process directions → coaching sessions.
+- PE3-65 · Management promotes engineer A over PM's preference for B → help A in the new role and keep B motivated.
+- PE3-66 · Team just formed by resource managers → expect relationship-building (forming) first.
+- PE3-67 · Member keeps challenging the risk strategy in front of others → first meet them privately to understand concerns.
+- PE3-68 · Less experienced member wants a challenging critical task → assign it with support from the experienced member.
+- PE3-69 · Junior team must deliver features fast (choose two) → clear accountability levels + empower self-organization.
+- PE3-70 · Self-organized team with rotating facilitator misses something → the team shares accountability.
+- PE3-71 · Agile and predictive teams struggle to coordinate → meet senior members of both to set working rules.
+- PE3-72 · Standups overrun with problem-solving → move it to a separate session for the people involved.
+- PE3-73 · Team distrusts an expert's communication style (choose two) → encourage respectful questions + help the expert feel safe to communicate.
+- PE3-74 · Centralized PM style led to a design that missed expectations → should have empowered the team to shape scope early.
+- PE3-75 · 20 people in 5 countries with no face-to-face meetings → use virtual team tools for meetings and deliverables.
+- PE3-76 · New member misses deliverables → coach the new member.
+- PE3-77 · Junior member asks advice on risk mitigation → give guidance and follow with development activity.
+- PE3-78 · Team proposes moving members after each increment → support the team's decision and delegate it.
+- PE3-79 · Agile team performing but bored → let the team analyze it in the retrospective and self-correct.
+- PE3-80 · Laissez-faire style failed with a new team → should have used a more directive style fitted to the team's maturity.
+- PE3-81 · Member's personal issues start affecting others → discuss with the team how to handle the performance problem.
+- PE3-82 · Product owner unresponsive, causing rework → first find the root cause.
+- PE3-83 · Hybrid: member keeps delivering late → talk with the member.
+- PE3-84 · Member says equal daily output is unrealistic → discuss with the team in the retrospective (not via PMO).
+- PE3-85 · Requirements debate is delaying scope definition → timebox the debate.
+
+## T4 – Engage stakeholders
+- PE4-01 · Backlog shows another division owns a key component but was never involved → involve that division's product owner to align resources and roadmap.
+- PE4-02 · Line staff have high interest in a process redesign → run workshops so they co-design the improvements.
+- PE4-03 · Sponsor gives charter, immediately asks for budget and outcomes → first identify and engage stakeholders.
+- PE4-04 · Manager from another department keeps pulling status from developers → review the engagement plan and strategy for that person.
+- PE4-05 · Government stakeholder replaced, newcomer objects to recent changes → update the register and give a tailored onboarding.
+- PE4-06 · Rollout across 100+ countries → communicate with stakeholders in their preferred ways.
+- PE4-07 · Stakeholder dislikes an effective AI forecasting tool → explain its merits and keep using it.
+- PE4-08 · Stakeholders disengaged from weekly virtual meetings → review engagement methods and tailor meetings to their needs.
+- PE4-09 · Clinical advisory committee created for doctors and nurses → purpose: early buy-in and continuous feedback.
+- PE4-10 · Admin staff worried about data security → include them in security planning and demonstrate controls.
+- PE4-11 · New stakeholder gives input after vendor recommendation → run a new stakeholder analysis.
+- PE4-12 · Stakeholder gets information late and feels excluded from decisions → update communications and engagement plans.
+- PE4-13 · Complex project with frequent change → increase active engagement of key stakeholders.
+- PE4-14 · Operations manager objects to an approved change → meet them to explain the background and understand concerns.
+- PE4-15 · Organization knows only predictive; hybrid is recommended → present hybrid benefits to key stakeholders to gain support.
+- PE4-16 · Busy stakeholder questions frequent reviews → explain how frequent reviews create value and reduce rework.
+- PE4-17 · Internal stakeholder upset at being left out, asks to add a requirement → engage them to learn more before responding.
+- PE4-18 · Key external stakeholder's support depends on unrelated favors → inform the sponsor and document it in the engagement plan.
+- PE4-19 · Customer's PM changes near closure → review latest status and update stakeholders.
+- PE4-20 · Busy board-member sponsor not engaged → keep informed and consult according to their needs.
+- PE4-21 · Opinionated non-decision-maker client rep may block progress → secure their buy-in before key decision meetings.
+- PE4-22 · New client technical manager feels under-informed → review and update the engagement plan.
+- PE4-23 · Similar past product angered customers → define a high-influence user focus group as stakeholders.
+- PE4-24 · Key stakeholder cannot attend a critical scope-change meeting → meet them beforehand to get their view.
+- PE4-25 · Vendor announces a component delay → identify affected stakeholders and expectations, assess the delay.
+- PE4-26 · Stakeholder needed for resources refuses to engage, sees no benefit → meet them to discuss the deliverable's impact for them.
+- PE4-27 · Another VP raises a valid late concern that delays release → should have identified them as a stakeholder early.
+- PE4-28 · New interested stakeholder must understand goals, benefits and risks → update the engagement plan.
+- PE4-29 · Key stakeholder drifted away and later rejected a feature → should have tailored communication to their needs.
+- PE4-30 · Stakeholder questions value just before charter approval → should have analyzed stakeholders earlier.
+- PE4-31 · 100+ stakeholders, unsure about participation levels → evaluate the engagement assessment matrix.
+- PE4-32 · Data on stakeholders' roles, history and influence → use it in stakeholder analysis.
+- PE4-33 · High-risk first-of-its-kind project, external stakeholders reluctant → open dialogue on constraints, assumptions and critical inputs.
+- PE4-34 · Key HR resource refuses to approve the plan → speak directly with them to understand why.
+- PE4-35 · Inherited stakeholder wants more and different updates → meet them to understand the request.
+- PE4-36 · Customer says ignore an activist group near the site → add the group as stakeholders and analyze their impact.
+- PE4-37 · Tension and mistrust among stakeholders → hold consultations so everyone sees the issues the same way.
+- PE4-38 · Demanding SME stakeholder hard to work with → evaluate and look for better ways to communicate with them.
+- PE4-39 · Sponsor keeps changing priorities mid-sprint → meet the sponsor to explain the value of a stable sprint cycle.
+- PE4-40 · Stakeholder says the strategy is unclear but refuses a working session → share documents and invite them to raise concerns.
+- PE4-41 · Senior stakeholder pushes for one big delivery at the end → understand their concerns and explain incremental delivery benefits.
+- PE4-42 · Stakeholder frequently on site interrupting the team → understand their concerns and give regular feedback through status.
+- PE4-43 · Matrix client with stakeholders from many units → analyze stakeholders and act on the results.
+- PE4-44 · Project similar to one that ended last year → use its lessons learned to start the stakeholder register.
+- PE4-45 · Stakeholder emails complaints to developers → route them to the product owner.
+- PE4-46 · Near completion, stakeholder says their requirement was not shown in the prototype → document and validate requirements through more frequent engagement.
+- PE4-47 · Stakeholder privately distrusts the status report → meet them to get direct feedback.
+- PE4-48 · Stakeholders from many countries and languages → analyze each group's communication needs.
+- PE4-49 · Stakeholder discovered weeks before completion → analyze their interest and impact first.
+- PE4-50 · Influential stakeholder's roadmap ignores PM's recommendations (choose two) → discuss its reasoning + align it to the framework and assess risks.
+- PE4-51 · Too many stakeholders to interview before the deadline → prioritize the most impacted ones.
+- PE4-52 · Two stakeholders engaged less than planned, stuck in irrelevant meetings → review and update the engagement plan.
+- PE4-53 · Stakeholder new to agile resists collaboration → address the behavior directly and give feedback.
+- PE4-54 · Multiregional stakeholders → analyze interest to build an engagement strategy first.
+- PE4-55 · Landowner refuses access in the final stage → review the agreement, meet them about concerns, inform the client.
+
+## T5 – Align stakeholder expectations
+- PE5-01 · Regional sales manager wants added features and new priorities → meet them to understand needs, then bring it to project prioritization.
+- PE5-02 · Stakeholders from academia, industry and government identified → facilitate sessions to understand and align expectations.
+- PE5-03 · Client wants an aggressive schedule while scope decisions are pending → offer to facilitate internal sessions to finalize decisions.
+- PE5-04 · Finance was left out of the business case and rejects the ROI → meet product owner and finance to agree on corrections.
+- PE5-05 · Key marketing director doesn't understand hybrid → mentor the director.
+- PE5-06 · Stakeholder questions PO's decision to release an MVP → support the PO and improve alignment with that stakeholder.
+- PE5-07 · Plan approved on differing understandings → should have validated each stakeholder's understanding at kickoff.
+- PE5-08 · Sponsor unhappy with how requirements are developing → evaluate the stakeholder's expectations.
+- PE5-09 · Sponsor questions team members individually about scope → facilitate an alignment session between team and sponsor.
+- PE5-10 · Conflicting stakeholder requirements → negotiate a common agreement with those stakeholders.
+- PE5-11 · Stakeholder strongly objects at kickoff to a de-scoped task → should have met key stakeholders in advance for scope feedback.
+- PE5-12 · Client known for slow document approvals → agree acceptable approval times with the client upfront.
+- PE5-13 · Finance objects to a design favoring another department → meet both departments to understand and address needs.
+- PE5-14 · New phase brings new stakeholders → identify and categorize them.
+
+## T6 – Manage stakeholder expectations
+- PE6-01 · Client says the project doesn't meet their needs → review scope and the change process with the client.
+- PE6-02 · Client worried about a personnel change → meet the client to understand and address concerns.
+- PE6-03 · Client prefers the previous team → introduce the new team and invite the client to demos.
+- PE6-04 · Functional manager publicly blames the new PM → listen and show understanding of their needs.
+- PE6-05 · Customer complaints about stability despite reassurances → find the root cause of the complaints.
+- PE6-06 · Supervisor asks if users were satisfied (choose two) → send a feedback questionnaire + deliver materials and ask for comments.
+- PE6-07 · New agile team, customer still unhappy → review the situation with the customer and adjust with the team.
+
+## T7 – Help ensure knowledge transfer
+- PE7-01 · Member responsible for quality lacks knowledge and enthusiasm → mentor them and arrange expert knowledge sharing.
+- PE7-02 · Fast-growing consultancy with high turnover → periodic lessons-learned workshops and a shared repository.
+- PE7-03 · New members waste time learning business terms → have the SME organize documentation in a central repository.
+- PE7-04 · Team reluctant to prepare handover documents before moving on → stress the importance of knowledge transfer.
+- PE7-05 · Developer lacks experience in the technology → set up mentoring.
+- PE7-06 · Stakeholders want only experienced members on their deliverables → team agreement for experienced members to mentor others.
+- PE7-07 · PM must leave suddenly, self-managed team → workshops to review and document status, tasks and responsibilities together.
+- PE7-08 · Team overloaded with knowledge-sharing emails → use pull access to knowledge repositories.
+- PE7-09 · Country teams deploy the same solution separately → regular cross-team meetings to share issues and solutions.
+- PE7-10 · SME asks PM to write their lessons-learned entry → PM takes ownership of documenting it.
+- PE7-11 · Mixed experience team, schedule approved → pair each expert as mentor to a less experienced member.
+- PE7-12 · Member faces a problem already solved in a past project → share that project's lessons learned.
+- PE7-13 · Verifying knowledge transfer to operations at closure → use meetings with operations.
+- PE7-14 · New team leader struggling → mentor the new leader.
+- PE7-15 · Member struggling where others have experience → ask an experienced member to support them.
+- PE7-16 · R&D project closing → ensure knowledge transfer activities are done as planned.
+- PE7-17 · Agile AI projects keep hitting the same delays as before → include knowledge transfer to the team as backlog activities.
+- PE7-18 · Key member resigns in two weeks → build a knowledge transfer plan with the remaining team.
+- PE7-19 · New member owns a complex core task in a critical phase → mentoring and coaching.
+- PE7-20 · New software for a finance team's month-end → end-user training to transfer knowledge.
+- PE7-21 · Agile project with fast-changing domain knowledge → mentor team and stakeholders to exchange knowledge during sprints.
+
+## T8 – Plan and manage communication
+- PE8-01 · Change information shared only with executives, rumors spread → revise the communications plan to reach all levels.
+- PE8-02 · Stakeholders find the emailed weekly report confusing (choose two) → hold a regular meeting + co-design a clearer report template.
+- PE8-03 · Part-time PO flooded with email questions, estimates stalled → hold one meeting with all parties to resolve open items.
+- PE8-04 · Hybrid: sponsor wants cost trends, PO wants flow metrics → report both financial and delivery metrics.
+- PE8-05 · Communicating status of a health-records rollout via PMO → identify stakeholder needs and report accordingly.
+- PE8-06 · Outsourced and internal teams show falling engagement, no feedback loop → hold a retrospective to surface team-level issues.
+- PE8-07 · People say they get updates late or not at all → review the communications plan to find the gaps.
+- PE8-08 · Many stakeholder channels in a complex healthcare project → tailored communication strategy from stakeholder analysis.
+- PE8-09 · Multiple teams need better coordination → weekly cross-functional meetings.
+- PE8-10 · Senior stakeholder slow to approve documents → review the communication plan and approval process with them.
+- PE8-11 · Release delayed because a developer missed a group email → review the communications management plan.
+- PE8-12 · Stakeholders find the relocated PM's emails harsh → adjust the communications approach to build trust.
+- PE8-13 · Cost-overrun risk logged but not reported, CEO surprised → should have followed the communications plan.
+- PE8-14 · Standups impossible across three time zones → encourage frequent small meetings of two or three members.
+- PE8-15 · PO prefers an approved collaboration tool over email → update the communications plan and share it.
+- PE8-16 · Director approves changes with the client behind the PM → talk directly with the director about the communications plan.
+- PE8-17 · Global virtual team misses messages and deadlines → identify the root cause of the communication problems.
+- PE8-18 · Senior manager wants a heavier status template than the agile board → contact them to understand their needs.
+- PE8-19 · Member resents a long status report nobody reads → review the report's requirements with them to redefine its purpose.
+- PE8-20 · Team newly distributed struggles with collaboration → add collaboration tools to the communications plan.
+- PE8-21 · 1,000+ beneficiaries need progress information → intranet site they can access (pull).
+- PE8-22 · Company-wide multiregion kickoff → use virtual tools to remove geographic barriers.
+- PE8-23 · Virtual members can't join regular update meetings → discuss with them and revise the communications plan.
+- PE8-24 · Matrix org setting up communications with many specialists → focus on recipients' needs.
+- PE8-25 · Executive wants an agile progress update → invite them to see the information radiators.
+- PE8-26 · Agile transition: team suggests a burndown chart → include it in regular reporting to stakeholders.
+- PE8-27 · Community health project → keep the community updated through regular community meetings.
+- PE8-28 · New sponsor unaware of serious issues → email a concise summary and request an urgent face-to-face meeting.
+- PE8-29 · Capacity upgrade in a running plant (hybrid) → weekly colocated meetings with key stakeholders.
+- PE8-30 · Scrum members out of sync mid-sprint → daily standups were not held.
+- PE8-31 · Team across time zones needs timely updates → pull communication.
+- PE8-32 · Stakeholder asks about a deliverable not in the status report → invite them to the next iteration review.
+- PE8-33 · Business managers complain of stale information → review the communications plan and stakeholder register.
+- PE8-34 · Organization intolerant of deviations wants visibility → develop a communications plan for updates.
+- PE8-35 · Many ad hoc update requests after kickoff → meet stakeholders to review the communications plan.
+- PE8-36 · Dependent work streams lack coordination and visibility → update the communications management plan.
+- PE8-37 · Remote stakeholder misses sign-off notices → check whether channels suit that stakeholder and adjust.
